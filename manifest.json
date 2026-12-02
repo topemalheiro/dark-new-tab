@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "Dark New Tab",
+  "version": "1.0",
+  "description": "A black new tab page that redirects to your chosen URL, with no white flash. Meant to be paired with Dark Reader.",
+  "chrome_url_overrides": { "newtab": "index.html" },
+  "permissions": ["storage"],
+  "options_ui": { "page": "options.html", "open_in_tab": false }
+}
