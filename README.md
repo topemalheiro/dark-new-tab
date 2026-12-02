@@ -10,3 +10,8 @@ especially when paired with Dark Reader.
 3. Disable any other "new tab" extension (only one can own the new tab page).
 
 Change the URL from the extension's options (right-click the icon → Extension options).
+
+## Also kill the flash before the page loads (Linux)
+Edge paints its own light background first. Make the browser itself dark:
+`echo '--force-dark-mode' > ~/.config/microsoft-edge-stable-flags.conf`, then restart Edge
+(or set Settings → Appearance → Default theme → Dark).
